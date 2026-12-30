@@ -21,7 +21,7 @@ export function Design() {
           <a
             href="/ui/docs/"
             data-intent="primary"
-            className="inline-flex items-center gap-6 rounded-panel bg-accent px-5 py-3 font-medium text-surface hover:bg-accent-dark"
+            className="inline-flex items-center gap-6 rounded-panel bg-accent px-5 py-3 font-medium text-surface hover:bg-accent-dark active:bg-ink"
           >
             Start locally <span aria-hidden="true">→</span>
           </a>

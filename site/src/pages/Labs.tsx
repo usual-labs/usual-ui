@@ -48,7 +48,7 @@ export function Labs() {
             <a
               href="/ui/"
               data-intent="primary"
-              className="mt-8 inline-flex items-center gap-6 rounded-panel bg-accent px-5 py-3 font-medium text-surface hover:bg-accent-dark"
+              className="mt-8 inline-flex items-center gap-6 rounded-panel bg-accent px-5 py-3 font-medium text-surface hover:bg-accent-dark active:bg-ink"
             >
               Explore the tool <span aria-hidden="true">→</span>
             </a>

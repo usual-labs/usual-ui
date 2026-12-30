@@ -32,6 +32,10 @@
 .preview-pages button:hover {
   background: var(--paper);
 }
+.preview-pages button:active:not(:disabled) {
+  background: var(--pressed);
+  filter: none;
+}
 .preview-pages [aria-selected='true'] {
   background: var(--selected);
   border-color: #ddd6ed;
@@ -94,6 +98,11 @@
 }
 .app-sample button:hover:not(:disabled) {
   filter: brightness(0.95);
+}
+/* Dimming shows on every sample fill, including transparent and dark ones. */
+.app-sample button:active:not(:disabled) {
+  opacity: 0.6;
+  filter: none;
 }
 .app-sample p:last-child {
   margin-bottom: 0;
