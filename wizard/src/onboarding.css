@@ -25,7 +25,7 @@
   gap: 9px;
   text-align: left;
   padding: 8px 14px;
-  font-size: 12px;
+  font-size: var(--text-xs);
   background: transparent;
   border: 1px solid transparent;
   border-radius: 8px;
@@ -41,7 +41,7 @@
   flex-shrink: 0;
   border: 1px solid var(--line);
   border-radius: 6px;
-  font-size: 10px;
+  font-size: var(--text-xs);
   font-variant-numeric: tabular-nums;
 }
 .onboarding-steps [aria-current='step'] {
@@ -60,7 +60,7 @@
   min-height: 0;
   min-width: 0;
   border-right: 1px solid var(--line);
-  font-size: 14px;
+  font-size: var(--text-sm);
   background: var(--surface);
 }
 .onboarding-fields {
@@ -71,15 +71,15 @@
   scrollbar-gutter: stable;
 }
 .onboarding-fields > h1 {
-  font-size: 28px;
+  font-size: var(--text-xl);
   margin: 0 0 12px;
   letter-spacing: -0.045em;
   outline: none;
 }
 .onboarding-fields h3,
 .onboarding-question legend {
-  font-size: 15px;
-  font-weight: 700;
+  font-size: var(--text-md);
+  font-weight: 600;
   margin-bottom: 8px;
 }
 .onboarding-fields p {
@@ -103,12 +103,12 @@
   padding: 16px;
   border: 1px solid var(--line);
   border-radius: 10px;
-  font-size: 12px;
+  font-size: var(--text-xs);
   color: var(--muted);
 }
 .onboarding-scope-summary strong {
   display: block;
-  font-size: 24px;
+  font-size: var(--text-lg);
   letter-spacing: -0.04em;
   margin-bottom: 4px;
   color: var(--ink);
@@ -121,7 +121,7 @@
   margin: 12px 0;
 }
 .onboarding-scope dt {
-  font-size: 12px;
+  font-size: var(--text-xs);
   color: var(--muted);
   margin-top: 16px;
 }
@@ -183,13 +183,13 @@
   gap: 6px 10px;
 }
 .onboarding-option-title strong {
-  font-size: 14px;
+  font-size: var(--text-sm);
 }
 .onboarding-option-description {
   display: block;
   margin-top: 7px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: var(--text-sm);
 }
 .onboarding input[type='radio'],
 .onboarding input[type='checkbox'] {
@@ -204,10 +204,10 @@
   cursor: not-allowed;
 }
 .onboarding-recommended {
-  font-size: 10px;
+  font-size: var(--text-xs);
   line-height: 1.5;
   color: var(--accent);
-  font-weight: 650;
+  font-weight: 500;
   padding: 2px 6px;
   background: #e7e1f3;
   border-radius: 4px;
@@ -224,7 +224,7 @@
 .onboarding-swatches code {
   display: inline-flex;
   align-items: center;
-  font-size: 10px;
+  font-size: var(--text-xs);
   color: var(--muted);
 }
 .onboarding-swatch {
@@ -269,7 +269,7 @@
   padding: 8px 16px;
   background: var(--selected);
   border-radius: var(--sample-controlRadius, 6px);
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 .option-specimen--shape > span + span {
   border-radius: var(--sample-cardRadius, 0);
@@ -280,29 +280,29 @@
   flex-wrap: wrap;
   gap: 4px 12px;
   margin-top: 8px;
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--muted);
 }
 .option-value-list code {
-  font-size: 10px;
+  font-size: var(--text-xs);
   color: var(--ink);
 }
 .option-preview-note {
   display: block;
   margin-top: 8px;
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--muted);
 }
 .onboarding-json {
   max-height: 320px;
   padding: 12px;
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .onboarding details {
   margin-top: 12px;
 }
 .onboarding details summary {
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 .onboarding details ul {
   padding-left: 20px;
@@ -318,7 +318,7 @@
   padding: 10px 0;
 }
 .onboarding-defer {
-  font-size: 12px;
+  font-size: var(--text-xs);
   font-weight: 500;
   color: var(--muted);
 }
@@ -327,7 +327,7 @@
   padding: 12px;
   border-radius: 8px;
   background: var(--selected);
-  font-size: 12px;
+  font-size: var(--text-xs);
   font-weight: 500;
 }
 .onboarding-navigation {
@@ -338,7 +338,7 @@
 }
 .onboarding-progress-status {
   margin: 0 0 12px;
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--muted);
 }
 .onboarding-progress-status[data-unsaved='true'] {
@@ -350,7 +350,7 @@
   flex-wrap: wrap;
 }
 .onboarding-navigation button {
-  font-size: 12px;
+  font-size: var(--text-xs);
   padding: 10px 12px;
   white-space: nowrap;
 }
@@ -367,12 +367,12 @@
   overflow: auto;
 }
 .onboarding .eyebrow {
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--accent);
   margin-bottom: 10px;
 }
 .onboarding .small-text {
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 .onboarding-choice-review > section {
   padding: 14px 0;
@@ -385,12 +385,12 @@
   gap: 16px;
 }
 .onboarding-choice-review-heading h3 {
-  font-size: 13px;
+  font-size: var(--text-sm);
   margin: 0;
 }
 .onboarding-choice-review-heading button {
   padding: 5px 9px;
-  font-size: 11px;
+  font-size: var(--text-xs);
   background: white;
 }
 .onboarding-choice-list {
@@ -403,13 +403,14 @@
   justify-content: space-between;
   align-items: baseline;
   gap: 12px;
-  font-size: 12px;
+  font-size: var(--text-xs);
   margin-top: 10px;
 }
 .onboarding-choice-list span {
   color: var(--muted);
 }
 .onboarding-choice-list strong {
+  font-weight: 500;
   text-align: right;
 }
 .onboarding-choice-review > p {

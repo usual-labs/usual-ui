@@ -17,6 +17,11 @@
   --hover: #efeeeb;
   --pressed: #dedcd7;
   --selected: #f0edf7;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+  --text-xl: 28px;
 }
 
 * {
@@ -44,7 +49,7 @@ button {
   padding: 11px 17px;
   background: var(--accent);
   color: #fff;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.4;
 }
 button:hover:not(:disabled) {
@@ -71,7 +76,7 @@ button.secondary:active:not(:disabled) {
   filter: none;
 }
 button.small {
-  font-size: 13px;
+  font-size: var(--text-xs);
   padding: 7px 11px;
 }
 a {
@@ -97,30 +102,34 @@ h1,
 h2,
 h3,
 h4 {
+  font-weight: 600;
   line-height: 1.15;
   margin: 0;
 }
+strong {
+  font-weight: 600;
+}
 h2 {
-  font-size: 24px;
+  font-size: var(--text-lg);
   letter-spacing: -0.04em;
   margin-bottom: 14px;
 }
 h3 {
-  font-size: 16px;
+  font-size: var(--text-md);
   letter-spacing: -0.02em;
 }
 h4 {
-  font-size: 14px;
+  font-size: var(--text-sm);
   margin-bottom: 8px;
 }
 small {
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 code,
 pre,
 .code-editor {
   font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 code {
   overflow-wrap: anywhere;
@@ -137,8 +146,8 @@ pre {
   overflow-y: auto;
 }
 label {
-  font-weight: 600;
-  font-size: 13px;
+  font-weight: 500;
+  font-size: var(--text-sm);
   display: block;
 }
 input[type='search'],
@@ -167,8 +176,8 @@ fieldset {
 }
 summary {
   cursor: pointer;
-  font-weight: 600;
-  font-size: 14px;
+  font-weight: 500;
+  font-size: var(--text-sm);
   padding: 8px 0;
 }
 details p {
@@ -213,8 +222,8 @@ details > pre {
   display: flex;
   gap: 8px;
   align-items: center;
-  font-size: 16px;
-  font-weight: 750;
+  font-size: var(--text-md);
+  font-weight: 600;
   letter-spacing: -0.04em;
   color: var(--ink);
   text-decoration: none;
@@ -228,7 +237,7 @@ details > pre {
   color: var(--ink);
   width: 28px;
   height: 28px;
-  font-size: 20px;
+  font-size: var(--text-lg);
   margin-right: 4px;
 }
 .brand-mark span {
@@ -240,7 +249,7 @@ details > pre {
 }
 .project-name {
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--text-xs);
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
@@ -249,7 +258,7 @@ details > pre {
   max-width: 1280px;
   margin: 0 auto;
   padding: 24px;
-  font-size: 14px;
+  font-size: var(--text-sm);
 }
 .guided-main {
   display: flex;
@@ -268,13 +277,13 @@ details > pre {
   padding: 8px 24px;
 }
 .eyebrow {
-  font-size: 11px;
-  font-weight: 600;
+  font-size: var(--text-xs);
+  font-weight: 500;
   color: var(--muted);
   margin-bottom: 8px;
 }
 h1 {
-  font-size: 30px;
+  font-size: var(--text-xl);
   letter-spacing: -0.04em;
 }
 .sr-only {
@@ -299,8 +308,8 @@ h1 {
 }
 .step-nav a {
   text-decoration: none;
-  font-size: 12px;
-  font-weight: 650;
+  font-size: var(--text-xs);
+  font-weight: 500;
 }
 #discover,
 #policy,
@@ -330,7 +339,7 @@ h1 {
   border: 1px solid var(--line);
   border-radius: 4px;
   padding: 6px 9px;
-  font-size: 10px;
+  font-size: var(--text-xs);
   line-height: 1.4;
   white-space: nowrap;
   color: var(--muted);
@@ -348,7 +357,7 @@ h1 {
 }
 .muted {
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 .source {
   color: var(--muted);
@@ -367,7 +376,7 @@ h1 {
   background: var(--paper);
   border-radius: 8px;
   padding: 16px 18px;
-  font-size: 13px;
+  font-size: var(--text-sm);
   margin: 20px 0;
   line-height: 1.6;
 }
@@ -385,7 +394,7 @@ h1 {
 }
 .error-text {
   color: #b83227;
-  font-size: 13px;
+  font-size: var(--text-sm);
   margin-top: 12px;
 }
 .empty {
@@ -393,7 +402,7 @@ h1 {
   background: var(--paper);
   border: 1px dashed var(--line-strong);
   border-radius: 8px;
-  font-size: 13px;
+  font-size: var(--text-sm);
   line-height: 1.7;
   color: var(--muted);
   margin: 18px 0;
@@ -411,7 +420,7 @@ h1 {
   display: none;
 }
 .live-status {
-  font-size: 13px;
+  font-size: var(--text-sm);
   color: var(--accent);
 }
 .working:before {
@@ -419,7 +428,7 @@ h1 {
   padding-right: 7px;
 }
 .small-text {
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 footer {
   display: flex;
@@ -427,7 +436,7 @@ footer {
   justify-content: space-between;
   border-top: 1px solid var(--line);
   padding: 25px 0 35px;
-  font-size: 10px;
+  font-size: var(--text-xs);
   color: var(--muted);
 }
 

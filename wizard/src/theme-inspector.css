@@ -2,7 +2,7 @@
   min-width: 0;
   color: var(--ink);
   background: var(--surface);
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 .theme-inspector-header {
   display: flex;
@@ -15,11 +15,11 @@
   display: block;
   margin-bottom: 6px;
   color: var(--muted);
-  font-size: 10px;
+  font-size: var(--text-xs);
 }
 .theme-inspector-header h3 {
   margin: 0;
-  font-size: 15px;
+  font-size: var(--text-md);
   letter-spacing: -0.02em;
 }
 .theme-inspector-header button {
@@ -30,7 +30,7 @@
   padding: 0 20px;
   margin: 12px 0 16px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: var(--text-xs);
   line-height: 1.6;
 }
 .theme-inspector-status {
@@ -39,7 +39,7 @@
   border-radius: 6px;
   background: var(--paper);
   color: var(--muted);
-  font-size: 10px;
+  font-size: var(--text-xs);
 }
 .theme-inspector-section {
   border-top: 1px solid var(--line);
@@ -52,7 +52,7 @@
   padding: 16px 20px;
   list-style: none;
   cursor: pointer;
-  font-weight: 650;
+  font-weight: 600;
 }
 .theme-inspector-section summary::-webkit-details-marker {
   display: none;
@@ -62,7 +62,7 @@
   align-items: center;
   gap: 10px;
   color: var(--muted);
-  font-size: 10px;
+  font-size: var(--text-xs);
   font-weight: 400;
 }
 .theme-section-chevron {
@@ -76,7 +76,7 @@
   padding: 0 20px;
   margin: -4px 0 18px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: var(--text-xs);
   line-height: 1.5;
 }
 .theme-inspector-section fieldset {
@@ -91,7 +91,7 @@
   display: flex;
   align-items: center;
   gap: 7px;
-  font-size: 11px;
+  font-size: var(--text-xs);
   font-weight: 500;
 }
 .theme-adjusted-dot {
@@ -144,7 +144,7 @@
   background: transparent;
   color: var(--ink);
   font-family: inherit;
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .theme-token-field select {
   width: 100%;
@@ -155,7 +155,7 @@
   color: var(--ink);
   background: var(--surface);
   font: inherit;
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .theme-number-heading {
   display: flex;
@@ -181,11 +181,11 @@
   color: var(--ink);
   background: transparent;
   font: inherit;
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .theme-number-value > span {
   color: var(--muted);
-  font-size: 10px;
+  font-size: var(--text-xs);
 }
 .theme-token-field input[type='range'] {
   display: block;
@@ -207,7 +207,7 @@
   display: block;
   margin: 6px 0 0;
   color: var(--muted);
-  font-size: 10px;
+  font-size: var(--text-xs);
   line-height: 1.5;
 }
 .theme-field-error {

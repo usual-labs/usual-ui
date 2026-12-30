@@ -41,7 +41,7 @@ export function Labs() {
               IN DEVELOPMENT
             </div>
             <h2 className="text-title font-semibold tracking-tight">Usual UI</h2>
-            <p className="mt-5 max-w-md text-lg leading-relaxed text-muted">
+            <p className="mt-5 max-w-md text-xl leading-relaxed text-muted">
               A design linter for AI-heavy development. Turn your tokens, component conventions, and
               semantic rules into feedback an agent can actually use.
             </p>

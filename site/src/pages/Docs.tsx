@@ -64,7 +64,7 @@ export function Docs() {
             <br />
             to a dependable check.
           </h1>
-          <p className="mt-6 text-lg leading-relaxed text-muted">
+          <p className="mt-6 text-xl leading-relaxed text-muted">
             Install @usualui/lint from npm and use your existing coding agent to turn project
             decisions into a contract you can check.
           </p>

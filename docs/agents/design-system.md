@@ -17,5 +17,8 @@ reviewed project's values and must not inherit new wizard rules.
   color field 10 around 4, segmented controls 8 around 4).
 - **Touch:** `wizard/src/touch-targets.css` loads last and gives controls 44px targets
   under `pointer: coarse` without changing text size. New small controls belong there.
+- **Type:** five sizes, `--text-xs` to `--text-xl` (12, 14, 16, 20, 28). Weight 600 is for
+  titles, option names and counts; buttons, labels, disclosures and badges use 500.
+  `showcase.css` restores the samples' own label and heading weights.
 
 Source anchors: `package.json`, `src/cli.ts`, `src/project.ts`, `src/config.ts`, `src/records.ts`, `src/playwright.ts`.

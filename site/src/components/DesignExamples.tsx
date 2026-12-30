@@ -22,7 +22,7 @@ export function ExampleComparison({
       <div className="grid gap-5 lg:grid-cols-2">
         {(['before', 'after'] as const).map((side) => (
           <div key={side} className="min-w-0">
-            <h3 className="mb-4 text-lg font-medium">
+            <h3 className="mb-4 text-xl font-medium">
               {side === 'before' ? 'Before' : 'Approved repair'}
             </h3>
             <div className="mb-4 overflow-hidden rounded-panel border border-line bg-paper">

@@ -20,7 +20,7 @@
   flex-wrap: wrap;
 }
 .preview-toolbar-actions > button {
-  font-size: 11px;
+  font-size: var(--text-xs);
   padding: 9px 12px;
 }
 .preview-toolbar-actions .preview-customize {
@@ -49,7 +49,7 @@
 }
 .preview-studio-tools button {
   padding: 7px 10px;
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .preview-devices {
   background: var(--paper);
@@ -103,20 +103,20 @@
   gap: 8px;
 }
 .preview-inspector-heading h3 {
-  font-size: 15px;
+  font-size: var(--text-md);
   margin: 0;
   letter-spacing: -0.03em;
 }
 .preview-inspector-heading .eyebrow {
   margin: 0 0 5px;
-  font-size: 10px;
+  font-size: var(--text-xs);
 }
 .preview-inspector-heading button {
-  font-size: 10px;
+  font-size: var(--text-xs);
   padding: 5px 8px;
 }
 .preview-inspector-intro {
-  font-size: 11px;
+  font-size: var(--text-xs);
   line-height: 1.6;
   color: var(--muted);
   margin: 10px 0 18px;
@@ -126,14 +126,14 @@
   border-radius: 8px;
   padding: 10px 12px;
   margin-bottom: 20px;
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 .preview-presets summary {
-  font-weight: 600;
-  font-size: 12px;
+  font-weight: 500;
+  font-size: var(--text-xs);
 }
 .preview-presets p {
-  font-size: 11px;
+  font-size: var(--text-xs);
   line-height: 1.6;
   color: var(--muted);
 }
@@ -147,7 +147,7 @@
 .preview-presets label {
   display: grid;
   gap: 6px;
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .preview-presets select {
   min-width: 0;
@@ -169,15 +169,15 @@
   background: var(--selected);
   border-bottom: 1px solid #ddd6ed;
   color: var(--accent);
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .preview-exploration-note strong {
   display: block;
-  font-size: 12px;
+  font-size: var(--text-xs);
   margin-bottom: 3px;
 }
 .preview-exploration-note button {
-  font-size: 11px;
+  font-size: var(--text-xs);
   padding: 7px 10px;
   flex-shrink: 0;
 }
@@ -203,15 +203,15 @@
   gap: 16px;
 }
 .preview-export header h2 {
-  font-size: 22px;
+  font-size: var(--text-lg);
   letter-spacing: -0.04em;
   margin: 0;
 }
 .preview-export header button {
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 .preview-export > p {
-  font-size: 13px;
+  font-size: var(--text-sm);
   line-height: 1.7;
   color: var(--muted);
 }
@@ -219,7 +219,7 @@
   margin: 22px 0 16px;
 }
 .preview-export-formats button {
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 .preview-export-formats [aria-pressed='true'] {
   background: var(--selected);
@@ -228,8 +228,8 @@
 }
 .preview-export > label {
   display: block;
-  font-size: 12px;
-  font-weight: 600;
+  font-size: var(--text-xs);
+  font-weight: 500;
   margin-bottom: 8px;
 }
 .preview-export textarea {
@@ -248,13 +248,13 @@
     monospace;
 }
 .preview-export .preview-export-note {
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .preview-export footer {
   margin-top: 18px;
 }
 .preview-export footer span {
-  font-size: 12px;
+  font-size: var(--text-xs);
   color: var(--muted);
 }
 .preview-export footer button {
@@ -298,7 +298,7 @@
     align-items: start;
   }
   .preview-export header h2 {
-    font-size: 19px;
+    font-size: var(--text-lg);
   }
 }
 .preview-inspector-panel .theme-inspector {

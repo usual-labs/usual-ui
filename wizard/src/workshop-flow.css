@@ -10,7 +10,7 @@
   margin-bottom: 18px;
 }
 .repair-actions > span {
-  font-size: 13px;
+  font-size: var(--text-sm);
   margin-right: auto;
 }
 .review-groups {
@@ -25,14 +25,14 @@
   gap: 10px;
   border-bottom: 1px solid var(--line);
   padding: 12px 0;
-  font-size: 13px;
+  font-size: var(--text-sm);
 }
 .review-groups span {
   color: var(--muted);
 }
 .source-list {
   padding-left: 20px;
-  font-size: 12px;
+  font-size: var(--text-xs);
   max-height: 340px;
   overflow-y: auto;
   line-height: 1.7;
@@ -43,7 +43,7 @@
 .handoff-prompt {
   min-height: 170px;
   font-family: 'SFMono-Regular', Consolas, monospace;
-  font-size: 12px;
+  font-size: var(--text-xs);
   margin-top: 10px;
 }
 .workshop-status {
@@ -59,13 +59,13 @@
 }
 .workshop-status p {
   color: var(--muted);
-  font-size: 13px;
+  font-size: var(--text-sm);
   margin: 5px 0 0;
 }
 .workshop-status a {
   flex-shrink: 0;
-  font-size: 13px;
-  font-weight: 650;
+  font-size: var(--text-sm);
+  font-weight: 500;
 }
 .workshop-disclosure {
   border: 1px solid var(--line);
@@ -74,7 +74,7 @@
   margin: 16px 0;
 }
 .workshop-disclosure > summary {
-  font-size: 14px;
+  font-size: var(--text-sm);
 }
 .workshop-disclosure[open] > summary {
   margin-bottom: 12px;
@@ -85,16 +85,16 @@
   flex-wrap: wrap;
   gap: 12px 24px;
   margin: 20px 0;
-  font-size: 13px;
+  font-size: var(--text-sm);
   color: var(--muted);
 }
 .audit-counts strong {
   color: var(--ink);
-  font-size: 18px;
+  font-size: var(--text-lg);
   margin-right: 4px;
 }
 .audit-help > summary {
-  font-size: 12px;
+  font-size: var(--text-xs);
   color: var(--muted);
 }
 .audit-group-empty {
@@ -126,11 +126,11 @@
   height: 24px;
   border-radius: 50%;
   background: var(--paper);
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .handoff-sequence [aria-current='step'] {
   color: var(--accent);
-  font-weight: 650;
+  font-weight: 500;
 }
 .handoff-sequence [aria-current='step'] span {
   background: var(--selected);

@@ -16,12 +16,12 @@
   background: var(--surface);
 }
 .preview-toolbar h2 {
-  font-size: 16px;
+  font-size: var(--text-md);
   letter-spacing: -0.02em;
   margin: 0 0 4px;
 }
 .preview-toolbar span {
-  font-size: 11px;
+  font-size: var(--text-xs);
   color: var(--muted);
 }
 .theme-switch {
@@ -36,7 +36,7 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 12px;
+  font-size: var(--text-xs);
   padding: 8px 10px;
   border: 0;
   background: transparent;
@@ -67,7 +67,7 @@
   gap: 12px;
   padding: 8px 24px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .showcase-connection button {
   display: flex;
@@ -77,7 +77,7 @@
 .showcase-message {
   padding: 16px 24px;
   background: var(--paper);
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 .showcase-message p {
   margin: 6px 0 0;
@@ -96,10 +96,10 @@
   border-radius: 8px;
   color: var(--muted);
   background: var(--surface);
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 .reference-limits summary {
-  font-size: 11px;
+  font-size: var(--text-xs);
   font-weight: 500;
 }
 .design-sample {
@@ -139,6 +139,17 @@
   --sample-primary: #e2e3e5;
   --sample-onPrimary: #202225;
   --sample-focus: #f7f7f7;
+}
+/* Samples keep their own weights instead of the wizard's type scale. */
+:where(.design-sample) :is(h2, h3, h4, strong) {
+  font-weight: 700;
+}
+:where(.design-sample) label {
+  font-size: 13px;
+  font-weight: 600;
+}
+:where(.design-sample) summary {
+  font-weight: 600;
 }
 .design-sample h2 {
   font-size: var(--sample-headingSize);

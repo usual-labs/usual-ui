@@ -7,6 +7,7 @@
 - Show a pressed state on wizard, sample and website buttons, distinct from hover.
 - Match the wizard's repair bar, color field and preview-size switcher corners to the controls inside them.
 - Enlarge small wizard and website controls to 44px targets on touch screens without enlarging their text; make each finding's checkbox easier to click.
+- Reduce the wizard to five text sizes, keep semibold for titles and counts, and drop the website's in-between 18px size.
 - Add a wizard theme studio with bounded light/dark exploration, undo/redo, setup comparison, canvas sizing, and reference/request export; deepen application previews and component states while keeping exploration separate from approved project policy.
 - Add a themed wizard preview gallery with Design system, Components, Dashboard, Mail, Chat, CRM, and Finance examples, local interactions, and a source switch that preserves the connected project showcase.
 - Polish the wizard's seven-step onboarding and repair workspace with clearer choices, contextual previews, saved-progress feedback, concise policy disclosures, and responsive layouts; verify the example onboarding and selected-repair flow in a browser while preserving explicit policy approval and activation boundaries.

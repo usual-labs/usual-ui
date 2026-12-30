@@ -26,7 +26,7 @@
   border-radius: 6px;
   background: transparent;
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--text-xs);
   padding: 8px 12px;
 }
 .preview-pages button:hover {
@@ -48,7 +48,7 @@
   gap: 6px 16px;
   margin: 0 0 14px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: var(--text-xs);
 }
 .reference-gallery .reference-limits {
   margin: 16px 0 0;
@@ -62,7 +62,7 @@
 }
 .preview-source button {
   padding: 8px 12px;
-  font-size: 12px;
+  font-size: var(--text-xs);
 }
 .preview-source [aria-pressed='true'] {
   background: var(--selected);
