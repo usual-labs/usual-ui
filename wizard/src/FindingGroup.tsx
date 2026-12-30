@@ -118,13 +118,15 @@ export function FindingGroup({
           {visible.slice(0, limit).map((finding) => (
             <li key={finding.id} className="finding">
               {!decision && (
-                <input
-                  type="checkbox"
-                  checked={selected.has(finding.id)}
-                  disabled={disabled}
-                  onChange={() => setSelected(toggleGroup(selected, [finding]))}
-                  aria-label={`Select ${finding.ruleId} at ${finding.file}:${finding.line}:${finding.column}`}
-                />
+                <label className="finding-select">
+                  <input
+                    type="checkbox"
+                    checked={selected.has(finding.id)}
+                    disabled={disabled}
+                    onChange={() => setSelected(toggleGroup(selected, [finding]))}
+                    aria-label={`Select ${finding.ruleId} at ${finding.file}:${finding.line}:${finding.column}`}
+                  />
+                </label>
               )}
               <div className="finding-body">
                 <code className="source">

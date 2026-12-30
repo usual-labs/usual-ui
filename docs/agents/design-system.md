@@ -15,5 +15,7 @@ reviewed project's values and must not inherit new wizard rules.
 - **Corners:** where a control sits in the corner of a rounded container, the outer
   radius is about the inner radius plus padding and border (repair bar 24 around 8,
   color field 10 around 4, segmented controls 8 around 4).
+- **Touch:** `wizard/src/touch-targets.css` loads last and gives controls 44px targets
+  under `pointer: coarse` without changing text size. New small controls belong there.
 
 Source anchors: `package.json`, `src/cli.ts`, `src/project.ts`, `src/config.ts`, `src/records.ts`, `src/playwright.ts`.

@@ -21,7 +21,7 @@ export function Layout({
       <header className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-6 px-6 py-6">
         <a
           href="/"
-          className="flex items-center gap-3 text-xl font-semibold tracking-tight"
+          className="flex items-center gap-3 pointer-coarse:py-2 text-xl font-semibold tracking-tight"
           aria-label="Usual Labs home"
         >
           <svg
@@ -39,21 +39,21 @@ export function Layout({
           <a
             href="/ui/"
             aria-current={page === 'design' ? 'page' : undefined}
-            className="hover:text-accent"
+            className="hover:text-accent pointer-coarse:py-3"
           >
             Usual UI
           </a>
           <a
             href="/ui/docs/"
             aria-current={page === 'docs' ? 'page' : undefined}
-            className="hover:text-accent"
+            className="hover:text-accent pointer-coarse:py-3"
           >
             Documentation <span aria-hidden="true">↗</span>
           </a>
           <a
             href="/blog/"
             aria-current={page === 'blog' ? 'page' : undefined}
-            className="hover:text-accent"
+            className="hover:text-accent pointer-coarse:py-3"
           >
             Blog
           </a>
@@ -62,13 +62,13 @@ export function Layout({
       <main id="main">{children}</main>
       <footer className="mx-auto mt-24 flex max-w-6xl flex-wrap justify-between gap-6 border-t border-line px-6 py-8 text-sm text-muted">
         <div>
-          <a href="/" className="font-medium text-ink">
+          <a href="/" className="inline-block font-medium text-ink pointer-coarse:py-3">
             Usual Labs
           </a>
           <p className="mt-2">Tools for the everyday craft.</p>
         </div>
         <div className="flex gap-6">
-          <a className="hover:text-accent" href="/ui/docs/">
+          <a className="hover:text-accent pointer-coarse:py-3" href="/ui/docs/">
             Local setup
           </a>
           <span>Open source · MIT</span>

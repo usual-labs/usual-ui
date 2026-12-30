@@ -1,0 +1,83 @@
+/*
+ * 44px targets on touch screens; text keeps its size. Samples are excluded because
+ * they show the reviewed project's own control sizes.
+ */
+@media (pointer: coarse) {
+  button:not(.design-sample *),
+  .onboarding-steps button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  summary:not(.design-sample *) {
+    padding-block: 14px;
+  }
+  .preview-presets,
+  .workshop-disclosure,
+  .reference-limits {
+    padding-block: 0;
+  }
+  .preview-presets[open],
+  .workshop-disclosure[open],
+  .reference-limits[open] {
+    padding-bottom: 10px;
+  }
+  .wordmark,
+  .workshop-status a,
+  .step-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .workshop-status a {
+    gap: 4px;
+  }
+  .step-nav {
+    padding-block: 4px;
+  }
+  .selection-label,
+  .onboarding-defer {
+    align-items: center;
+    min-height: 44px;
+  }
+  .onboarding .onboarding-defer input {
+    margin: 0;
+  }
+  .variable-choice,
+  .theme-token-field select,
+  .preview-presets select,
+  .audit-toolbar input {
+    min-height: 44px;
+  }
+  /* The negative margin keeps the checkbox where it was. */
+  .finding-select {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin: -10px -12px -10px -14px;
+  }
+  .theme-color-control {
+    gap: 14px;
+    padding-block: 0;
+  }
+  .theme-color-swatch input[type='color'] {
+    inset: -11px;
+    width: 44px;
+    height: 44px;
+  }
+  .theme-color-control input[type='text'],
+  .theme-number-value input {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .theme-number-value {
+    padding-block: 0;
+  }
+  .theme-number-heading {
+    margin-bottom: 0;
+  }
+  .theme-token-field input[type='range'] {
+    height: 44px;
+  }
+}

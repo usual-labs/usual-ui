@@ -12,6 +12,7 @@ import './business-shell.css';
 import './business-context.css';
 import './message-samples.css';
 import './component-samples.css';
+import './touch-targets.css';
 
 const root = document.getElementById('root');
 if (!root) throw new Error('The wizard root could not be found.');

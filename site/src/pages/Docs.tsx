@@ -41,11 +41,17 @@ export function Docs() {
           <p className="font-mono text-xs uppercase tracking-widest text-muted">
             Local setup guide
           </p>
-          {sections.map(([id, title]) => (
-            <a key={id} href={`#${id}`} className="block hover:text-accent">
-              {title}
-            </a>
-          ))}
+          <div>
+            {sections.map(([id, title]) => (
+              <a
+                key={id}
+                href={`#${id}`}
+                className="block py-2 hover:text-accent pointer-coarse:py-3"
+              >
+                {title}
+              </a>
+            ))}
+          </div>
         </nav>
       </aside>
       <article className="min-w-0 space-y-16 lg:col-span-3">

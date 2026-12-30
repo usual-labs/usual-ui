@@ -290,8 +290,11 @@
   border-top: 1px solid var(--line);
   padding: 18px 0;
 }
-.finding > input {
-  margin-top: 3px;
+.finding-select {
+  flex-shrink: 0;
+  margin: -4px;
+  padding: 4px;
+  cursor: pointer;
 }
 .decision-marker {
   display: grid;

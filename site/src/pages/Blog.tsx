@@ -27,7 +27,10 @@ export function Blog({
     <section className="mx-auto max-w-3xl px-6 pb-16 pt-16">
       {post ? (
         <article>
-          <a href="/blog/" className="text-sm text-accent hover:underline">
+          <a
+            href="/blog/"
+            className="inline-block text-sm text-accent hover:underline pointer-coarse:py-3"
+          >
             ← All posts
           </a>
           <header className="mb-10 mt-8">
@@ -39,7 +42,7 @@ export function Blog({
             {children}
           </div>
           <footer className="mt-8 border-t border-line pt-5 text-sm">
-            <a href="/ui/" className="text-accent hover:underline">
+            <a href="/ui/" className="inline-block text-accent hover:underline pointer-coarse:py-3">
               Explore Usual UI →
             </a>
           </footer>
@@ -57,7 +60,10 @@ export function Blog({
                 <li key={entry.slug} className="border-t border-line py-8">
                   <PostDate date={entry.date} />
                   <h2 className="mt-3 text-2xl font-medium tracking-tight">
-                    <a href={`/blog/${entry.slug}/`} className="hover:text-accent">
+                    <a
+                      href={`/blog/${entry.slug}/`}
+                      className="hover:text-accent pointer-coarse:py-2"
+                    >
                       {entry.title}
                     </a>
                   </h2>

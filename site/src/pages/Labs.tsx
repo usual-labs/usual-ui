@@ -27,7 +27,7 @@ export function Labs() {
           </p>
           <a
             href="/ui/"
-            className="mt-6 inline-flex items-center gap-3 font-medium text-accent hover:underline"
+            className="mt-6 inline-flex items-center gap-3 font-medium text-accent hover:underline pointer-coarse:py-3"
           >
             Meet Usual UI <span aria-hidden="true">↗</span>
           </a>

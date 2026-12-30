@@ -25,7 +25,7 @@ export function Design() {
           >
             Start locally <span aria-hidden="true">→</span>
           </a>
-          <a href="#checks" className="font-medium hover:text-accent">
+          <a href="#checks" className="font-medium hover:text-accent pointer-coarse:py-3">
             See what gets checked ↓
           </a>
         </div>
@@ -101,7 +101,10 @@ export function Design() {
             fonts. The checker never imports application code. Project showcases require
             @usualui/lint 0.3.0 or later.
           </p>
-          <a href="/ui/docs/" className="mt-6 inline-block font-medium text-accent hover:underline">
+          <a
+            href="/ui/docs/"
+            className="mt-6 inline-block font-medium text-accent hover:underline pointer-coarse:py-3"
+          >
             Read the setup guide →
           </a>
         </div>

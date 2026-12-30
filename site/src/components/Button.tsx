@@ -22,7 +22,7 @@ export function Button({
       disabled={disabled}
       aria-label={label}
       aria-pressed={pressed}
-      className="rounded-panel border border-ink bg-ink px-4 py-2 text-sm font-medium text-surface hover:bg-muted active:opacity-50 disabled:opacity-50"
+      className="rounded-panel border border-ink bg-ink px-4 py-2 pointer-coarse:py-3 text-sm font-medium text-surface hover:bg-muted active:opacity-50 disabled:opacity-50"
     >
       {children}
     </button>
