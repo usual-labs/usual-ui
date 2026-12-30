@@ -12,5 +12,8 @@ reviewed project's values and must not inherit new wizard rules.
 - **Pressed:** every button has an `:active` look that is stronger than its hover
   (`--pressed` for quiet buttons, a darker filter for filled ones). Sample buttons
   dim instead, because that shows on any project color. Disabled buttons do not react.
+- **Corners:** where a control sits in the corner of a rounded container, the outer
+  radius is about the inner radius plus padding and border (repair bar 24 around 8,
+  color field 10 around 4, segmented controls 8 around 4).
 
 Source anchors: `package.json`, `src/cli.ts`, `src/project.ts`, `src/config.ts`, `src/records.ts`, `src/playwright.ts`.
